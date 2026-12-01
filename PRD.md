@@ -9,8 +9,8 @@ AUTHOR : Team Kooq
 
 
 1. PRODUCT OVERVIEW
- FoundIT is a centralized, campus focused lost-and-found registry, custody ledger and blind ownership verification platform built for university ecosystems. It is designed as a lightweight, mobile and web responsive and RESTful backend service. FoundIT replaces fragmented peer-to-peer social media broadcasts (such as departmental Whatsapp groups and 224-hour status updates) with a persistent, searchable and tamper-evident database connecting item finders, custodians(hostel porters and campus security), and rightful owners.
- To prevernt fraudulent claims. FoundIT enforces a Blind Verification and Custody Tracking Workflow. Publis listings redact sensitive item identifiers and the claimants must pass secret challenge questions set by the finder or custodian before exact pickup coordinates / a single-use handover PIN/QR pass are unlocked.
+ FoundIT is a centralized, campus focused lost-and-found registry, custody ledger and blind ownership verification platform built for university ecosystems. It is designed as a lightweight, mobile and web responsive and RESTful backend service. FoundIT replaces fragmented peer-to-peer social media broadcasts (such as departmental Whatsapp groups and 24-hour status updates) with a persistent, searchable and tamper-evident database connecting item finders, custodians(hostel porters and campus security), and rightful owners.
+ To prevent fraudulent claims. FoundIT enforces a Blind Verification and Custody Tracking Workflow. Public listings redact sensitive item  identifiers and the claimants must pass secret challenge questions set by the finder or custodian before exact pickup coordinates / a single-use handover PIN/QR pass are unlocked.
 
  2. PROBLEM STATEMENT
  Across university campuses, particularly within student hostels, lecture halls and faculty complexes, the recovery of high value items (student IDs, keys, powerbanks, earbuds and mobile devices) relies on informal social broadcasts. This creates four systematic failures:
@@ -49,7 +49,7 @@ AUTHOR : Team Kooq
 
   Objective 6:
   StreamLine Intake UX
-  Median Item Logging Duration
+  Median Item Logging Duration  
   MVP Target: less than 60 seconds from login to published listing
 
 
