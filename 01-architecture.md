@@ -1,6 +1,6 @@
 1. Determine The Architectural Layer and Step.
  1.1 Introduction:
-     Foundit is a campus-focused lost-and-found platform designed to help students, staff, rightful owners, and institutional custodians manage lost and recovered items within a university. The system replaces the normal more stressful methods that may not have a final end product, methods such as WhatsApp groups and temporary social media posts, with an online centralised registry that provides searching, reporting, ownership verification, and secure handover.
+     FoundIt is a campus-focused lost-and-found platform designed to help students, staff, rightful owners, and institutional custodians manage lost and recovered items within a university. The system replaces stressful methods that may not provide a reliable outcome, such as WhatsApp groups and temporary social media posts, with an online centralized registry that provides searching, reporting, ownership verification, and secure handover.
 
      To support these functionalities, FoundIt requires a backend architecture that can process user requests, enforce security rules, verify ownership claims, and maintain accurate records of custody changes.
 
@@ -20,7 +20,7 @@
 
  1.3 Architectural Step
     Selected Step: Backend Architecture Design and Implementation Planning
-          The architectural step for FoundIt is the design and planning of the backend application layer. During this step, the backend is broken down into smaller components, the responsibilities of each components are defined, the technologies are selected, and the communication between componenets is established.
+          The architectural step for FoundIt is the design and planning of the backend application layer. During this step, the backend is broken down into smaller components, the responsibilities of each component are defined, the technologies are selected, and communication between components is established.
 
            This step involves identifying how the backend will:
                 1. Receive requests from the frontend.
@@ -38,7 +38,7 @@
 
 
 1.4 Why This Layer and Step are Appropriate for FoundIt
-        The Backend/ApplicationServer Layer is appropriate for FoundIt because most of the system's critical operations depend on server-side processing.
+        The Backend/Application Server Layer is appropriate for FoundIt because most of the system's critical operations depend on server-side processing.
 
         For example, when a student submits a claim for a found item, the backend must verify the student's identity, retrieve the private verification challenges, compare the submitted answers, enforce the attempt limit, determine whether the claim should be approved or require manual review, and update the item's status.
 
@@ -83,9 +83,9 @@
 
         Each layer will have a defined responsibility, reducing unnecessary coupling between the frontend, business logic, and database.
 
-        This architecture will be used for the MVP because it provides sufficient structure FoundIt's requirements while avoiding the additional complexity of deploying multiple independent backend services.
+        This architecture will be used for the MVP because it provides sufficient structure for FoundIt's requirements while avoiding the additional complexity of deploying multiple independent backend services.
 
- 2. Define the Componenets of the Backend
+ 2. Define the Components of the Backend
     The backend of FoundIt will be made up of different components that will work together to make the application function properly. Each component will have its own responsibility, instead of putting all the code and functions in one place.
 
     I chose to separate the backend into these components because it will make the system easier to understand, develop, maintain, and update in the future. Since FoundIt has different functions like user registration, logging lost and found items, verifying claims, managing custody and completing handovers, each of these functions needs to be handled properly.
@@ -106,7 +106,7 @@
      - Supporting HTTP methods such as GET, POST, PATCH and DELETE.
      - Organizing routes according to their functions.  
 
- 2.2 Middleware Componenet
+ 2.2 Middleware Component
     Middleware is made up of functions that run when a request is being processed by the backend. It helps check requests before they are allowed to continue to the controller.
 
     I included middleware because FoundIt needs to make sure that users are authenticated, have the correct permissions, and are submitting valid information before they can perform certain actions.
@@ -129,7 +129,7 @@
 
      For example, if a student tries to confirm that an item has been received at a hostel porter lodge, the middleware will check if the user is logged in and whether the user has the Custodian role. If the user is not authorized, the request will be rejected instead of allowing the student to perform the operation.
 
- 2.3 Controller Componenet
+ 2.3 Controller Component
     Controllers are responsible for handling requests after they have passed through the necessary middleware. They receive information from the request and communicate with the appropriate service to perform the operation.
 
     I see controllers as the part of the backend that connects the API routes to the actual logic of the application. They receive the request, pass the necessary information to the service, and return the result to the user.
@@ -172,7 +172,7 @@
 
     This component is important because the rules of FoundIt should be handled by the backend, not just the frontend. This will help prevent users from bypassing the system's rules by manipulating the interface.
 
- 2.5 Data Access/Repository Componenet
+ 2.5 Data Access/Repository Component
      The data access component is responsible for communicating with the database. It handles the operations needed to save, retrieve, update and query information stored in the database.
 
      I separated this component from the service because I don't want the business logic and database queries to be mixed together. This will make the code easier to organize and understand when we are working on the project.
@@ -190,7 +190,7 @@
 This makes the repository responsible for retrieving the data, while the service is responsible for deciding what to do with that data.
 
 2.6 Database Component
-   The database component is where FoundIT will store all the information that needs to be saved and accessed later.This includes user accounts, lost and found items, claims, verification questions, custody records and other important information.
+   The database component is where FoundIt will store all the information that needs to be saved and accessed later. This includes user accounts, lost and found items, claims, verification questions, custody records and other important information.
    I chose to include a database component because FoundIt needs a permanent and organized way of storing information. Unlike WhatsApp messages that can become difficult to find or disappear among other messages, the database will allow users to search for listings and allow the system to keep track of items over time.
                 Its responsibilities include:
                 i- Storing user information.

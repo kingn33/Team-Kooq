@@ -9,22 +9,22 @@ AUTHOR : Team Kooq
 
 
 1. PRODUCT OVERVIEW
- FoundIT is a centralized, campus focused lost-and-found registry, custody ledger and blind ownership verification platform built for university ecosystems. It is designed as a lightweight, mobile and web responsive and RESTful backend service. FoundIT replaces fragmented peer-to-peer social media broadcasts (such as departmental Whatsapp groups and 224-hour status updates) with a persistent, searchable and tamper-evident database connecting item finders, custodians(hostel porters and campus security), and rightful owners.
- To prevernt fraudulent claims. FoundIT enforces a Blind Verification and Custody Tracking Workflow. Publis listings redact sensitive item identifiers and the claimants must pass secret challenge questions set by the finder or custodian before exact pickup coordinates / a single-use handover PIN/QR pass are unlocked.
+ FoundIT is a centralized, campus-focused lost-and-found registry, custody ledger, and blind ownership verification platform built for university ecosystems. It is designed as a lightweight, mobile and web responsive, RESTful backend service. FoundIT replaces fragmented peer-to-peer social media broadcasts (such as departmental WhatsApp groups and 24-hour status updates) with a persistent, searchable, and tamper-evident database connecting item finders, custodians (hostel porters and campus security), and rightful owners.
+ To prevent fraudulent claims, FoundIT enforces a Blind Verification and Custody Tracking Workflow. Public listings redact sensitive item identifiers, and claimants must pass secret challenge questions set by the finder or custodian before exact pickup coordinates or a single-use handover PIN/QR pass are unlocked.
 
  2. PROBLEM STATEMENT
  Across university campuses, particularly within student hostels, lecture halls and faculty complexes, the recovery of high value items (student IDs, keys, powerbanks, earbuds and mobile devices) relies on informal social broadcasts. This creates four systematic failures:
-   A. Channnel Fragmentation: Lost-and-found notices are scattered across dozens of isolated departmental, level and hostel Whatsapp/Telegram groups, making comprehensive searching impossible.
+   A. Channel Fragmentation: Lost-and-found notices are scattered across dozens of isolated departmental, level and hostel WhatsApp/Telegram groups, making comprehensive searching impossible.
 
-   B. Information Ephemerality: Whatsapp Status updates expire after 24 houes, and group chat messgaes are rapidly buried under hundreds of unrelated texts.
+   B. Information Ephemerality: WhatsApp Status updates expire after 24 hours, and group chat messages are rapidly buried under hundreds of unrelated texts.
 
-   C. Custody Blind Spots : Even when a good Samaritan returns an item in, owners have no visibility into which specific hostel, faculty office, or campus security post currently holds the property.
+   C. Custody Blind Spots: Even when a good Samaritan returns an item, owners have no visibility into which specific hostel, faculty office, or campus security post currently holds the property.
 
-   D. Fraudulent Claims and Privacy Exposure  Posting unredacted photos of found items (e.g dislaying full matric numbers, bank card detials or distinct physical marks) enables bad actors to falsely claim valuables and exposes students personally identifiable information (PII).
+   D. Fraudulent Claims and Privacy Exposure: Posting unredacted photos of found items (e.g., displaying full matriculation numbers, bank card details, or distinct physical marks) enables bad actors to falsely claim valuables and exposes students' personally identifiable information (PII).
 
 
 3. BUSINESS OBJECTIVES AND SUCCESS METRICS
-  FoundIT aims to establish institutional trust as the offical digital lost-and-found utility for the univeristy before scaling to multi-campus and transit verticals.
+  FoundIT aims to establish institutional trust as the official digital lost-and-found utility for the university before scaling to multi-campus and transit verticals.
 
   Objective 1:
   Centralize Campus Recovery 
@@ -34,18 +34,18 @@ AUTHOR : Team Kooq
   Objective 2:
   Accelerate Item Return
   Median Times-to-Recovery
-  MVP Target: less than 48 hours for determinstic items,
-  less than 72 houes for general items
+  MVP Target: less than 48 hours for deterministic items,
+  less than 72 hours for general items
 
   Objective 3: 
   Eliminate Fraudulent Claims
   False-Claim Dispute Rate post-handover
-  MVP Target : 0% verified custody dispites, less than 5% rejected claims flagged for abuse.
+  MVP Target: 0% verified custody disputes, less than 5% rejected claims flagged for abuse.
 
   Objective 5 :
   Drive Institutional Adoption
-  Active Custodian Desks(Hostel and Security)
-  MVP Target : more than 80% of cmapus hostel porter posts onboarded.
+  Active Custodian Desks (Hostel and Security)
+  MVP Target: more than 80% of campus hostel porter posts onboarded.
 
   Objective 6:
   StreamLine Intake UX
@@ -54,61 +54,61 @@ AUTHOR : Team Kooq
 
 
 4. TARGET USERS
-  FoundIT serves three primary user roles, enforced via Rola-Based-Access Control (RBAC)
+  FoundIT serves three primary user roles, enforced via Role-Based Access Control (RBAC)
 
    A. The Owner(CLAIMANT) : Students or staff who have lost an item on campus. They need fast, filtered search capabilities, automated alerts when matching items are logged, and a secure way to prove ownership without exposing details publicly.
 
-   B. The Finder: Students, faculty or campus workers who discover an unattended item. They neeed a sub-60-second logging flow, automated claimant screening so they are not spammed with fake DMs, and the option to offload physical custody to a verified campus drop-off-hub.
+   B. The Finder: Students, faculty or campus workers who discover an unattended item. They need a sub-60-second logging flow, automated claimant screening so they are not spammed with fake DMs, and the option to offload physical custody to a verified campus drop-off hub.
 
-   C. The Custodian(Hostel Porter / Campus Security Officer) :   Institutional staff amnaging physical lost-and-found desks.They need a shared desk dashboard to log dropped-off items, track custody transfers, and execute zero-dispute physical handovers backed by a cryptographic/PIN audit log.
+   C. The Custodian (Hostel Porter / Campus Security Officer): Institutional staff managing physical lost-and-found desks. They need a shared desk dashboard to log dropped-off items, track custody transfers, and execute zero-dispute physical handovers backed by a cryptographic/PIN audit log.
 
 
 5. Stakeholders
-  Beyond daily end-users, the following institutional anad technical stakeholders govern deployment, compliance, and adoption:
+  Beyond daily end-users, the following institutional and technical stakeholders govern deployment, compliance, and adoption:
 
   A.University Students Affairs Division: Sponsors campus-wide rollout, mandates official usage across students halls of residence, and mediates unresolved ownership disputes.
 
-  B.Campus Security and Patrol Directorate: Operates the central lost and found holding vault, handles escalated/locked out claims (after failed serl-servie attempts), and audits high value gadget recoveries.
+  B.Campus Security and Patrol Directorate: Operates the central lost-and-found holding vault, handles escalated/locked-out claims (after failed self-service attempts), and audits high-value gadget recoveries.
 
   C.Hostel Porters: Manage day to day physical intake and release at residential lodges.
 
   D.University ICT/Identity Management unit: Provides Institutional email domain validation or matriculation format verification rules.
 
-  E.Product and Engineering Team: Responsible for backend architecture, datbase integrity, data privacy compliance (NDPR), and system maintenance.
+  E.Product and Engineering Team: Responsible for backend architecture, database integrity, data privacy compliance (NDPR), and system maintenance.
 
 6. USER STORIES
       FoundIT has three user stories,
-      A. The Owner(CLAIMANR)
-         i. Filtered Discvoery: As an owner, I want to filter the active registy by item category(ID card, Electronics, keys, wallet, clothing, other), date found, and campus zone so that i can quickly verify if my item has been logged.
+      A. The Owner (CLAIMANT)
+         i. Filtered Discovery: As an owner, I want to filter the active registry by item category (ID card, electronics, keys, wallet, clothing, other), date found, and campus zone so that I can quickly verify if my item has been logged.
 
          ii. Proactive Lost Alerts: As an owner, I want to submit a structured "Lost Item" report with tags and zone details so that the backend automatically notifies me via email/in-app alert when a matching "Found Item" is logged
 
          iii. Blind Claim Submission: As an owner, I want to answer the finder's secret challenge questions and optionally upload corroborating proof(e.g purchase receipt or photo) so that i can prove ownership privately.
 
-         iv. Pickup Pass and Location Unlock : As an approved claimant, I want to view the exact custodian desk, operating hours, and a single 4-digit PIN/QR code so that i can retrieve my item smoothly.
+         iv. Pickup Pass and Location Unlock: As an approved claimant, I want to view the exact custodian desk, operating hours, and a single 4-digit PIN/QR code so that I can retrieve my item smoothly.
        
        B. The Finder
          i. Rapid Privacy Masked Intake : As a finder, I want to log a found item in under 60 seconds with predefined tags, campus zones, and an uploaded photo  so that i can list an item without exposing sensitive details
 
-         ii. Challenge Prompt Configuration : As a finder, I want to ser 1 to 3 hidden verification questions and wxpected answers when logging an item so that unauthorized users are filtered out automatically.
+         ii. Challenge Prompt Configuration: As a finder, I want to set 1 to 3 hidden verification questions and expected answers when logging an item so that unauthorized users are filtered out automatically.
 
          iii. Custody Transfer to Desk: As a finder, I want to drop an item at a verified hostel porter's post and transfer digital custody in the app so that i am relieved of personal holding responsibility
 
        C. The Custodian
-         i. Desk Intake and Custody Logging :As a custodian, I want to log items surrendered at my desk directly into my station's digital ledger and accept incoming custody transfers from students.
+         i. Desk Intake and Custody Logging: As a custodian, I want to log items surrendered at my desk directly into my station's digital ledger and accept incoming custody transfers from students.
 
-         ii.PIN/QR Handover Verification: As a custodia, I want to validate a claimant 4-digit pickup PIN before releasing an item so that the system record an immutable audit log of the handover.
+         ii.PIN/QR Handover Verification: As a custodian, I want to validate a claimant's 4-digit pickup PIN before releasing an item so that the system records an immutable audit log of the handover.
 
-         iii. Escalation Resolution : As a campus security officer, I want to review locked claims and mauanlly override approval after inspecting physical ID in person. (where a studnt failed 2 automated finder attempts).
+         iii. Escalation Resolution: As a campus security officer, I want to review locked claims and manually override approval after inspecting a physical ID in person (where a student failed 2 automated finder attempts).
 
 7. Functional Requirements
    01 Authentication and Role Management
       i.   The system shall restrict registration and login to verified institutional email addresses (or verified matriculation/staff IDs) using JWT-based session authentication.
 
-       ii. The system shall enforce three distinct role based access control roles: STUDENT_STAFF (Owner/Finder capabilities), CUSTODIAN (Hostel Porter/Security desk permissions), and ADMIN (System & Security Supervisor).
+       ii. The system shall enforce three distinct role-based access control roles: STUDENT_STAFF (Owner/Finder capabilities), CUSTODIAN (Hostel Porter/Security desk permissions), and ADMIN (System & Security Supervisor).
 
     02  Item Registry and Intake
-       i.Users shall be able to create LOST or FOUND item records containing: title, category, campus_zone, date_time_found, public_description (sanitized), custody_type (WITH_FINDER or AT_CUSTODIAN_DESK), and custodian_location_id (if applicable)
+       i. Users shall be able to create LOST or FOUND item records containing: title, category, campus_zone, date_time_found, public_description (sanitized), custody_type (WITH_FINDER or AT_CUSTODIAN_DESK), and custodian_location_id (if applicable)
 
        ii. For FOUND items, the system shall require 1 to 3 VerificationChallenge objects (question_text, expected_answer, match_type: EXACT_DETERMINISTIC or MANUAL_REVIEW).
 
@@ -124,7 +124,7 @@ AUTHOR : Team Kooq
        iii.  Every custody change (Intake, Desk Transfer, Claim Approval, Physical Release) shall write an append-only entry to the CustodyAuditLog table containing item_id, actor_id, action, from_location, to_location, and timestamp.
 
      04 Blind Verification and Claim Engine   
-       i.A verified user may submit a claim against an AVAILABLE item by answering all configured challenge questions and optionally attaching a proof image URL.
+       i. A verified user may submit a claim against an AVAILABLE item by answering all configured challenge questions and optionally attaching a proof image URL.
 
        ii. Rate-Limiting & Brute-Force Guardrail: A user is restricted to a maximum of 2 claim attempts per item, with a mandatory 15-minute cooldown after the first failed attempt. Upon 2 failed attempts, the user is locked out of self-service claiming for that item and instructed to visit Campus Security for manual verification.
 
@@ -143,17 +143,17 @@ AUTHOR : Team Kooq
      01. Performance and Latency: Standard REST API read endpoints (GET /api/items, search/filter queries) shall respond in less than 300 ms at the 95th percentile under a concurrent load of 500 campus users.
      02. Security and Data Privacy
        i. All traffic must be encrypted in transit
-       ii. Secret challenge answers and pickup PINs must be stored hashed or encrypted at resta dn never return in public Data Transfer Objects. 
-       iii. Uplaoded images must strip EXIF GPS metadata upon ingestion to protect finder/owner privacy
+       ii. Secret challenge answers and pickup PINs must be stored hashed or encrypted at rest and must never be returned in public Data Transfer Objects.
+       iii. Uploaded images must strip EXIF GPS metadata upon ingestion to protect finder/owner privacy.
 
 
      02. Data Integrity and Concurrency: Item claim approvals and custody handovers must execute within ACID-compliant database transactions with row-level locking to prevent race conditions (e.g., two claimants being approved simultaneously for the same item).
 
-     03. Availability and Reliablility; The system shall maintain 99.5% uptime during academic semesters, with automated daily PostgreSQL database backups and point-in-time recovery.
+     03. Availability and Reliability: The system shall maintain 99.5% uptime during academic semesters, with automated daily PostgreSQL database backups and point-in-time recovery.
 
      04. Auditability : The CustodyAuditLog table must be immutable to guarantee tamper-evident institutional records.
 
-     05. Scability and Portability : The backend shall be stateless and containerized, alowing horizontal scaling from a single univeristy deployment to multi-tenant campus instances without schema rewrites.
+     05. Scalability and Portability: The backend shall be stateless and containerized, allowing horizontal scaling from a single university deployment to multi-tenant campus instances without schema rewrites.
 
 
 9. Scope and Priorities (MVP vs POST -MVP)
